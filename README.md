@@ -199,6 +199,18 @@ Sessions pick up the hooks when they start, so restart sessions that were alread
 </details>
 
 <details>
+<summary><b><code>brew update</code> shows a conflict for noman2002/agent-floor</b></summary>
+
+The tap's history was reset on 6 Dec 2026. If you tapped it before then, run this once:
+
+```bash
+T="$(brew --repo noman2002/agent-floor)"
+git -C "$T" rebase --abort 2>/dev/null; git -C "$T" fetch origin && git -C "$T" checkout -f main && git -C "$T" reset --hard origin/main
+brew upgrade agent-floor
+```
+</details>
+
+<details>
 <summary><b>How do I remove it?</b></summary>
 
 ```bash
