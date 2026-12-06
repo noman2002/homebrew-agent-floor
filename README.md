@@ -64,14 +64,15 @@ Permission requests, questions Claude asks you, finished turns and stuck agents 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/plans.png" alt="Ask CTO: your goal, the CTO's plan and the team's progress, with one task verified by QA and one still being checked">
+<img src="assets/plans.png" alt="Ask CTO chat: your request and the team's to-do list, one task verified by QA and one still being checked">
 </td>
 <td width="50%" valign="top">
 
 ### 👩‍💼 Just ask the CTO
 Every project gets a team: a **CTO**, **developers**, **QA** and a **designer**, already sitting at their desks. Click the CTO (it says *Ask me*) and type what you want, or pick a starter idea like *"Run flutter test and fix whatever fails"*.
 
-- The CTO reads the code and **replies with a short plan**. One click: **Start the team**. Or tick *Start right away* and skip the review.
+- It's a chat, like your editor's agent panel. The CTO reads the code and **replies with a short plan**. Want changes? Just reply. Happy? **Start team**.
+- Pick **Plan first** to review every plan, or **Auto-run** to let the team start as soon as the plan is ready.
 - **Developers** work in parallel, each in its own sandboxed git worktree and `af/*` branch, using your project's real test command (detected automatically).
 - **QA** runs the tests itself. A task turns green only when QA verifies it, not when the dev says so.
 - When it's done you get a copy-ready `git diff` per branch. **Nothing is ever pushed or merged for you.**

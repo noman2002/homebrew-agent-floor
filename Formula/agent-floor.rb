@@ -1,8 +1,8 @@
 class AgentFloor < Formula
   desc "Pixel office for Claude Code agents: one needs-you queue, approvals, replay"
   homepage "https://github.com/noman2002/homebrew-agent-floor"
-  url "https://github.com/noman2002/homebrew-agent-floor/releases/download/v0.3.1/agent-floor-0.3.1.tar.gz"
-  sha256 "7a33f426d2c11b793ea26501752771439f1a9a5964419606f37462d9664289bb"
+  url "https://github.com/noman2002/homebrew-agent-floor/releases/download/v0.3.2/agent-floor-0.3.2.tar.gz"
+  sha256 "8645765f0f98ad473383ff9225c8191ec4817ebcf4b5b1bf01b685bd2928fb93"
   license :cannot_represent
 
   depends_on :macos
